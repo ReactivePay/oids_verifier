@@ -7,7 +7,7 @@ A Ruby gem for verifying OIDC backchannel logout tokens from Keycloak with JWT s
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'oids_verifier'
+gem 'oids_verifier', git: 'https://gitlab.reactivepay.com/reactive-pay/oids_verifier/-/tree/develop'
 ```
 
 And then execute:
